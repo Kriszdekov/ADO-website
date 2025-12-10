@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Zámbó Krisztofer" />
+  <title>ADO rajongói oldal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header id="site-header">
+    <div id="logo">
+      <a href="#home" aria-label="ADO logó">
+        <span id="logo-mark">A</span>
+      </a>
+    </div>
+    <nav id="main-nav">
+      <a href="#home">Főoldal</a>
+      <a href="#bio">ADO élete</a>
+      <a href="#career">ADO karrierje</a>
+      <a href="#vocals">Vokáltechnikái</a>
+      <a href="#memes">Mémek</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Feltörekvő hang Japánból</p>
+        <h1>ADO</h1>
+        <p class="lede">Az a hang, ami azonnal felismerhető, és mindig új színt hoz a modern J-popba.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#bio">Ismerd meg</a>
+          <a class="btn ghost" href="#write">Írd le, mit szeretsz benne</a>
+        </div>
+      </div>
+      <div class="hero__image" aria-hidden="true">
+        <div class="vinyl"></div>
+        <div class="spark"></div>
+      </div>
+    </section>
+
+    <section id="bio" class="panel">
+      <div class="panel__header">
+        <p class="eyebrow">A kezdetek</p>
+        <h2>Ado világa</h2>
+      </div>
+      <p class="panel__text">Ado 2020-ban robbant be a köztudatba különleges, erőteljes hangjával. A "Usseewa" című dalával azonnal trenddé vált, miközben anonim személyisége misztikumot adott neki. Visszafogott megjelenése és futurisztikus hangzása egyszerre idézi a klubok füstjét és a neonfényű utcák szabadságát.</p>
+    </section>
+
+    <section id="career" class="grid">
+      <article class="card">
+        <p class="eyebrow">Díjak és listák</p>
+        <h3>Chart-történetek</h3>
+        <p>A "New Genesis" főcímdal a One Piece Film: Red-hez világszerte listavezető lett, így Ado neve több millió új hallgatóhoz jutott el.</p>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Turné</p>
+        <h3>Élő fellépések</h3>
+        <p>Koncertjein a vizuális elemek és az erőteljes vokál együtt teremtik meg a megismételhetetlen Ado-hangulatot.</p>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Együttműködések</p>
+        <h3>Közös projektek</h3>
+        <p>Producerek és zeneszerzők egész sora dolgozott már vele, hogy újabb és újabb stílusokat próbálhasson ki, megőrizve ikonikus karakterét.</p>
+      </article>
+    </section>
+
+    <section id="vocals" class="panel">
+      <div class="panel__header">
+        <p class="eyebrow">Hangkísérletek</p>
+        <h2>Vokáltechnikák</h2>
+      </div>
+      <ul class="feature-list">
+        <li><span class="dot"></span> Rekedtes magasak, amelyek mégis tisztán szólnak.</li>
+        <li><span class="dot"></span> Gyors váltások a mell- és fejhang között, minimális töréssel.</li>
+        <li><span class="dot"></span> Kreatív torzítás és effektek a modern klubhangzáshoz.</li>
+      </ul>
+    </section>
+
+    <section id="write" class="write-panel">
+      <div class="write-panel__content">
+        <p class="eyebrow">Írj róla</p>
+        <h2>Mit jelent neked Ado?</h2>
+        <p class="panel__text">Oszd meg, hogyan inspirál a zenéje, melyik dala a kedvenced, vagy milyen élmény köt hozzá. A mező a képernyő közepén áll, így minden gondolat rá irányul.</p>
+        <textarea aria-label="Írj Ado-ról" placeholder="Kezdj el írni..." maxlength="500"></textarea>
+        <p class="char-limit">500 karakteres mező – csak a lényeg.</p>
+      </div>
+    </section>
+
+    <section id="memes" class="panel">
+      <div class="panel__header">
+        <p class="eyebrow">Közösség</p>
+        <h2>Kedvenc mémek</h2>
+      </div>
+      <p class="panel__text">Ado karaktere és hangja rengeteg mémben visszaköszön. Gyűjtsük egy helyre a legjobbakat: videók, reakciók, remixek – jöhet minden, ami mosolyt csal az arcokra.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Rajongói oldal – készült szeretetből az ADO-hangért.</p>
+  </footer>
+</body>
+</html>
